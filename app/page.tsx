@@ -8,14 +8,14 @@ export default function Page() {
       {/* Dotted pattern background */}
       <div className="absolute inset-0 bg-gradient-to-br from-black via-emerald-950/30 to-black">
         <div
-          className="absolute inset-0 opacity-30"
+          className="absolute inset-0 opacity-30 dots-a"
           style={{
             backgroundImage: `radial-gradient(circle, #10b981 1px, transparent 1px)`,
             backgroundSize: "20px 20px",
           }}
         />
         <div
-          className="absolute inset-0 opacity-20"
+          className="absolute inset-0 opacity-20 dots-b"
           style={{
             backgroundImage: `radial-gradient(circle, #10b981 1px, transparent 1px)`,
             backgroundSize: "30px 30px",
@@ -31,19 +31,19 @@ export default function Page() {
 
         {/* Main content */}
         <main className="flex flex-1 flex-col items-center justify-center px-6 pb-32 mt-20">
-          <h1 className="mb-8 text-center font-black tracking-tighter text-emerald-400">
+          <h1 style={{ animationDelay: "100ms" }} className="reveal mb-8 text-center font-black tracking-tighter text-emerald-400">
             <span className="block text-7xl sm:text-8xl md:text-9xl lg:text-[12rem] xl:text-[14rem]">CHECKPOINT</span>
           </h1>
 
-          <p className="mb-12 text-center text-2xl font-semibold text-emerald-400 sm:text-3xl md:text-4xl">
-            Baby's year back 18
+          <p style={{ animationDelay: "450ms" }} className="reveal mb-12 text-center text-2xl font-semibold text-emerald-400 sm:text-3xl md:text-4xl">
+            19 years of our Christmas Baby 😘
           </p>
 
           {/* Icons */}
 
 
           {/* CTA Button */}
-          <Link href="/page1">
+          <Link href="/page1" className="reveal" style={{ animationDelay: "700ms" }}>
             <Button
               size="lg"
               className="border-2 border-emerald-400 bg-transparent px-12 py-6 text-xl font-bold text-emerald-400 hover:bg-emerald-400 hover:text-black transition-all"
@@ -56,7 +56,7 @@ export default function Page() {
         </main>
 
         {/* Footer */}
-        <footer className="flex items-end justify-between pt-6 px-6 pb-2">
+        <footer style={{ animationDelay: "900ms" }} className="reveal flex items-end justify-between pt-6 px-6 pb-2">
           {/* WUMP badge */}
 
           {/* Privacy text */}

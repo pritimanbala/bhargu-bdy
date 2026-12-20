@@ -123,3 +123,30 @@
     @apply bg-background text-foreground;
   }
 }
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: none; }
+}
+.rise { animation: rise 600ms cubic-bezier(0.16, 1, 0.3, 1) both; }
+@media (prefers-reduced-motion: reduce) { .rise { animation: none; } }
+
+@keyframes dots-a { to { background-position: 20px 20px; } }
+@keyframes dots-b { from { background-position: 15px 15px; } to { background-position: 45px -15px; } }
+.dots-a { animation: dots-a 3s linear infinite; }
+.dots-b { animation: dots-b 5s linear infinite; }
+
+@keyframes reveal {
+  from { opacity: 0; transform: translateY(28px) scale(0.94) rotate(-1.5deg); filter: blur(8px); }
+  to { opacity: 1; transform: none; filter: none; }
+}
+@keyframes kenburns { from { transform: scale(1); } to { transform: scale(1.08); } }
+.reveal { animation: reveal 800ms cubic-bezier(0.16, 1, 0.3, 1) both; }
+.kenburns { animation: kenburns 9s ease-in-out infinite alternate; }
+@media (prefers-reduced-motion: reduce) {
+  .dots-a, .dots-b, .reveal, .kenburns { animation: none; }
+}
+
+@keyframes floaty { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+.floaty { animation: floaty 6s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .floaty { animation: none; } }
