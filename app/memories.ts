@@ -91,7 +91,7 @@ export const memories: Record<string, Memory> = {
     caption: "Malls, airports and everything in between. Your friends are waiting, tap on the link now, it's already late. ",
     highlight: "Join now",
     images: ["mall", "mallcouple", "airport", "dark"],
-    link: "https://meet.google.com/hrj-niev-fzv",
+    link: "https://meet.google.com/syy-fzpj-ieu",
   },
 }
 
